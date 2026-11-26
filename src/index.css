@@ -1,15 +1,18 @@
-nav {
-  display: flex;
-  gap: 1rem;
-  padding: 1rem;
-}
-.movie-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
-  gap: 1rem;
-}
+@import "tailwindcss";
 
-.movie-card img {
-  width: 100%;
-  height: auto;
+@theme {
+  --color-bg: #0a0a12;
+  --color-surface: #161627;
+  --color-surface-hover: #202038;
+
+  --color-accent: #e50d1f;
+  --color-accent-soft: #3a0d16;
+
+  --color-text: #ffffff;
+  --color-muted: #9a9bb8;
+
+  --color-border: #2a2a45;
+  --color-star: #facc15;
+
+  --font-sans: "Outfit", system-ui, sans-serif;
 }
