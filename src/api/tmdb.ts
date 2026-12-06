@@ -33,3 +33,9 @@ export function getMovieDetails(id: number) {
     `${BASE_URL}/movie/${id}?api_key=${API_KEY}&append_to_response=credits,videos`,
   );
 }
+
+export function getNowPlayingMovies(page = 1) {
+  return request<PaginatedResponse<Movie>>(
+    `${BASE_URL}/movie/now_playing?api_key=${API_KEY}&page=${page}`,
+  );
+}
